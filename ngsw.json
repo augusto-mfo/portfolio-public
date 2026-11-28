@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1795818741831,
+  "timestamp": 1795873055578,
   "index": "/portfolio-public/index.html",
   "assetGroups": [
     {
@@ -11,16 +11,18 @@
         "ignoreVary": true
       },
       "urls": [
-        "/portfolio-public/chunk-G5S54DW3.js",
-        "/portfolio-public/chunk-JZAZDUQ3.js",
-        "/portfolio-public/chunk-KWIYYV2B.js",
-        "/portfolio-public/chunk-LWS7T7KH.js",
-        "/portfolio-public/chunk-UISDDM6D.js",
+        "/portfolio-public/chunk-A535EQ3K.js",
+        "/portfolio-public/chunk-CVKQBEYM.js",
+        "/portfolio-public/chunk-DHHY6XS4.js",
+        "/portfolio-public/chunk-KZCRTFTB.js",
+        "/portfolio-public/chunk-RO63HZC2.js",
+        "/portfolio-public/chunk-STSQKS5B.js",
+        "/portfolio-public/chunk-TGHTZESC.js",
         "/portfolio-public/favicon.ico",
         "/portfolio-public/index.html",
-        "/portfolio-public/main-OLECT647.js",
+        "/portfolio-public/main-FHIE3Z7Q.js",
         "/portfolio-public/manifest.webmanifest",
-        "/portfolio-public/styles-FKTWKE2G.css"
+        "/portfolio-public/styles-3HYVGUUT.css"
       ],
       "patterns": []
     },
@@ -110,11 +112,13 @@
     "/portfolio-public/backgrounds/studio-desktop.webp": "983d58ed6a30b55a6538b9f15670d38cf49a5c86",
     "/portfolio-public/backgrounds/studio-mobile.avif": "24bab66e5bd7d6903a8d7f59e12a17af19cb7469",
     "/portfolio-public/backgrounds/studio-mobile.webp": "6fe2fcc2eba38f661117aea85b4fff40cfaf61ff",
-    "/portfolio-public/chunk-G5S54DW3.js": "5be66bd2066051091bb52ef48cebf2cfaffa5993",
-    "/portfolio-public/chunk-JZAZDUQ3.js": "8a0ef6b901eae039a8147abc4d3ad8fd50845e86",
-    "/portfolio-public/chunk-KWIYYV2B.js": "c8daadbef5699bf1af04af4f89332be804ea4c5d",
-    "/portfolio-public/chunk-LWS7T7KH.js": "6f7a828e0d983a0b4e02432b64dd028a72db89b0",
-    "/portfolio-public/chunk-UISDDM6D.js": "1155903fca47af223cf1f73c39dbda76913713a4",
+    "/portfolio-public/chunk-A535EQ3K.js": "ab0136c263632aa75d32b8278949e6a82a9ebc35",
+    "/portfolio-public/chunk-CVKQBEYM.js": "4a57c35b693869ddec203455f69e49eeb32fe452",
+    "/portfolio-public/chunk-DHHY6XS4.js": "09c62f5db9ba9eac6c36fe09131bd8f0f95b5f58",
+    "/portfolio-public/chunk-KZCRTFTB.js": "d56d82b0458741bb319263e2120e4394062c12d3",
+    "/portfolio-public/chunk-RO63HZC2.js": "1ba907893e8b1c84d39cc7f70472669523833c5b",
+    "/portfolio-public/chunk-STSQKS5B.js": "7555edcb5d7e7209f575d986c6ff6a7fa1813195",
+    "/portfolio-public/chunk-TGHTZESC.js": "cdd2ca61e6653d9d2ba05f95a641729c58de3766",
     "/portfolio-public/favicon.ico": "8cddae915cc5086ced17f73884c39c3087adce3d",
     "/portfolio-public/icons/icon-128x128.png": "b77838a7a0784da3aa2229014378c37aa99df2f6",
     "/portfolio-public/icons/icon-144x144.png": "2975047770af8a2e41e14d2dd64f9023d54845a6",
@@ -124,8 +128,8 @@
     "/portfolio-public/icons/icon-512x512.png": "e5927803077edb978987f733b73e580bb2e35a9c",
     "/portfolio-public/icons/icon-72x72.png": "814c9cc36d6334dca31999d2b49baa8c1e41656b",
     "/portfolio-public/icons/icon-96x96.png": "e6c0956a98743da70b745e1838593da0bd21964c",
-    "/portfolio-public/index.html": "790441a2be18da09beb89e0b7800d93df87c11df",
-    "/portfolio-public/main-OLECT647.js": "72cc6ab9b6e10e897061c42b5a456a903eb83c3b",
+    "/portfolio-public/index.html": "82393c27b5e455cb78edd2b0f49491b7bd70c6cf",
+    "/portfolio-public/main-FHIE3Z7Q.js": "94a96913217aa3a0d25969f6576cecead671943e",
     "/portfolio-public/manifest.webmanifest": "28c0d5dd94137bfbc3f547e4c8b9d218a1822ea1",
     "/portfolio-public/screenshots/desktop.png": "85a78a430f181304b8972821281e53a74fdad807",
     "/portfolio-public/screenshots/freecell-card-game/screenshot01.png": "5c17079e1aca5f9438f7e80ecc0a479be7ad2fd0",
@@ -183,7 +187,7 @@
     "/portfolio-public/screenshots/tetris-game/screenshot02.png": "bb7496609f1f8db0cc37e3712a55459dd1366bc3",
     "/portfolio-public/screenshots/tetris-game/screenshot03.png": "3062125e7aec63f04e3f8acab82d43410196d804",
     "/portfolio-public/screenshots/tetris-game/screenshot04.png": "9b5289b961c104cfab68f9cdee3ddfe43ad711d0",
-    "/portfolio-public/styles-FKTWKE2G.css": "6eca8c041a13f4a0fe2f427afcd08ca827957330"
+    "/portfolio-public/styles-3HYVGUUT.css": "0be51b594bec4d2e36d9449b5a34698da1fd08ac"
   },
   "navigationUrls": [
     {

@@ -1,13 +1,20 @@
 {
   "nav": {
     "about": "Sobre",
-    "projects": "Projetos"
+    "projects": "Projetos",
+    "skills": "Skills"
   },
   "about": {
     "greeting": "Portfólio Pessoal",
     "role": "Engenheiro de Software",
     "bio": "Bem-vindo ao meu portefólio. Este espaço apresenta aplicações funcionais desenhadas para resolver problemas do quotidiano, avaliar diferentes padrões arquiteturais e prototipar integrações técnicas. Longe de serem produtos comerciais finais, estes projetos servem como provas de conceito robustas — abrangendo desde soluções independentes no client-side até sistemas full-stack distribuídos — funcionando como um laboratório avançado de engenharia para testar modos de falha e explorar limites arquiteturais. Cada projeto aqui apresentado é desenvolvido recorrendo a uma metodologia AI-DLC ou a estruturas modernas de engenharia assistida por IA, onde o desenho do sistema, a validação e a integridade arquitetural permanecem totalmente sob a direção do critério técnico humano.",
-    "viewProjects": "Ver projetos"
+    "career": "A minha carreira como engenheiro de software abrange mais de 15 anos de experiência na construção e modernização de sistemas nos setores bancário, seguros, saúde, indústria pesada e outras plataformas, para equipas e clientes na Europa, nos EUA e na América do Sul. A minha maior competência está em .NET (C#) e TypeScript (React, Angular, Node.js), com uma abordagem pragmática e adequada a cada contexto no desenho de soluções, e um historial de migração de grandes bases de código legadas sem tempo de inatividade. Foco-me na qualidade do código, trabalhando em equipas Agile/Scrum que aplicam TDD e DDD enquanto aplico ferramentas de IA para acelerar entregas.",
+    "viewProjects": "Ver projetos",
+    "viewSkills": "Ver skills"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "As tecnologias, ferramentas e práticas com que trabalho, agrupadas por área."
   },
   "projects": {
     "title": "Projetos",
