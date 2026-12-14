@@ -2,15 +2,15 @@
   "nav": {
     "about": "Sobre",
     "projects": "Projetos",
-    "skills": "Skills"
+    "skills": "Skills",
+    "backToTop": "Voltar ao topo",
+    "contact": "Contacto"
   },
   "about": {
     "greeting": "Portfólio Pessoal",
     "role": "Engenheiro de Software",
     "bio": "Bem-vindo ao meu portefólio. Este espaço apresenta aplicações funcionais desenhadas para resolver problemas do quotidiano, avaliar diferentes padrões arquiteturais e prototipar integrações técnicas. Longe de serem produtos comerciais finais, estes projetos servem como provas de conceito robustas — abrangendo desde soluções independentes no client-side até sistemas full-stack distribuídos — funcionando como um laboratório avançado de engenharia para testar modos de falha e explorar limites arquiteturais. Cada projeto aqui apresentado é desenvolvido recorrendo a uma metodologia AI-DLC ou a estruturas modernas de engenharia assistida por IA, onde o desenho do sistema, a validação e a integridade arquitetural permanecem totalmente sob a direção do critério técnico humano.",
-    "career": "A minha carreira como engenheiro de software abrange mais de 15 anos de experiência na construção e modernização de sistemas nos setores bancário, seguros, saúde, indústria pesada e outras plataformas, para equipas e clientes na Europa, nos EUA e na América do Sul. A minha maior competência está em .NET (C#) e TypeScript (React, Angular, Node.js), com uma abordagem pragmática e adequada a cada contexto no desenho de soluções, e um historial de migração de grandes bases de código legadas sem tempo de inatividade. Foco-me na qualidade do código, trabalhando em equipas Agile/Scrum que aplicam TDD e DDD enquanto aplico ferramentas de IA para acelerar entregas.",
-    "viewProjects": "Ver projetos",
-    "viewSkills": "Ver skills"
+    "career": "A minha carreira como engenheiro de software abrange mais de 15 anos de experiência na construção e modernização de sistemas nos setores bancário, segurador, financeiro, da saúde, de recursos humanos, da engenharia e da indústria pesada, para clientes na Europa, EUA e América do Sul. Com especialização em .NET (C#) e TypeScript (React, Angular, Node.js), participo em todas as fases de desenvolvimento até à entrega final. O meu trabalho combina uma arquitetura pragmática e migrações de sistemas legados sem tempo de inatividade com configuração completa de CI/CD, automação de builds, testes e containerização em infraestruturas on-premises e cloud-first. Para além da engenharia de software, concebo e construo soluções de IA aplicada, incluindo IA local-first e privada, sistemas RAG e harnesses de agentes multimodais. Estes fluxos de trabalho orquestrados por ferramentas apoiam o desenvolvimento de software e automatizam a geração de documentos, imagens, apresentações e UI, suportados por bases de código estáveis e bem estruturadas, construídas segundo boas práticas como os princípios SOLID, TDD, DDD e desenvolvimento assistido por IA."
   },
   "skills": {
     "title": "Skills",
@@ -21,14 +21,12 @@
     "subtitle": "Uma seleção de projetos pessoais e ferramentas técnicas desenvolvidas para otimizar rotinas diárias ou explorar desafios específicos de engenharia. Se encontrar alguma falha, bug, ou tiver perspetivas arquiteturais alternativas, entre em contacto — o feedback técnico e o debate de ideias são sempre bem-vindos.",
     "viewProject": "Testar",
     "techs": "Tecnologias",
-    "noProjects": "Projetos em breve.",
-    "feedbackCta": "Entra em contacto"
+    "noProjects": "Projetos em breve."
   },
   "footer": {
     "madeWith": "Feito com Angular",
     "by": "por Augusto Oliveira",
-    "visits": "visitas",
-    "contactAria": "Envia-me uma mensagem"
+    "visits": "visitas"
   },
   "contact": {
     "title": "Contacte-me",
@@ -50,6 +48,6 @@
     "successTitle": "Mensagem enviada",
     "successBody": "Agradeço o seu contacto — responderei com a maior brevidade.",
     "error": "Ocorreu um erro. Por favor, tente novamente mais tarde.",
-    "close": "Fechar"
+    "sendAnother": "Enviar outra mensagem"
   }
 }

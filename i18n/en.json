@@ -2,15 +2,15 @@
   "nav": {
     "about": "About",
     "projects": "Projects",
-    "skills": "Skills"
+    "skills": "Skills",
+    "backToTop": "Back to top",
+    "contact": "Contact"
   },
   "about": {
     "greeting": "Personal Portfolio",
     "role": "Software Engineer",
     "bio": "Welcome to my portfolio. This space showcases functional applications designed to solve practical everyday problems, evaluate different architectural patterns, and prototype technical integrations. Rather than final commercial products, these projects serve as robust proofs-of-concept spanning from independent client-side solutions to full-stack distributed systems, acting as an advanced engineering sandbox to test failure modes and explore architectural limits. Every project displayed here is developed utilizing an AI-DLC methodology or modern AI-assisted engineering frameworks, where system design, validation, and architectural integrity remain fully directed by human engineering judgment.",
-    "career": "My career as a software engineer spans 15+ years of experience building and modernizing systems in banking, insurance, healthcare, heavy industry and other platforms for teams and clients across Europe, the US, and South America. Strongest in .NET (C#) and TypeScript (React, Angular, Node.js), with a pragmatic, fit-for-purpose approach to design and a track record of migrating large legacy codebases with zero downtime. Focused on code quality, working in Agile/Scrum teams applying TDD, DDD while leveraging AI tools for faster delivery.",
-    "viewProjects": "View projects",
-    "viewSkills": "View skills"
+    "career": "My career as a software engineer spans 15+ years of experience building and modernizing systems across banking, insurance, finance, healthcare, human resources, engineering and heavy industry for clients in Europe, the US and South America. Strongest in .NET (C#) and TypeScript (React, Angular, Node.js), I take part in every development phase through final delivery. My work combines pragmatic architecture and zero-downtime legacy migrations with full CI/CD setup, build automation, testing and containerization across on-premises and cloud-first infrastructures. Beyond core engineering, I design and build Applied AI solutions, including local-first, private AI, RAG systems and multimodal agent harnesses. These tool-orchestrated workflows support software development and automate document, image, presentation and UI generation, backed by stable, well-structured codebases built with best practices like SOLID principles, TDD, DDD and AI-assisted development."
   },
   "skills": {
     "title": "Skills",
@@ -21,14 +21,12 @@
     "subtitle": "A selection of personal projects and technical tools built to streamline daily routines or explore specific engineering challenges. If you find any issues, bugs, or have alternative architectural perspectives, feel free to reach out—technical feedback and discussions are always welcome.",
     "viewProject": "Try it",
     "techs": "Technologies",
-    "noProjects": "Projects coming soon.",
-    "feedbackCta": "Get in touch"
+    "noProjects": "Projects coming soon."
   },
   "footer": {
     "madeWith": "Made with Angular",
     "by": "by Augusto Oliveira",
-    "visits": "visits",
-    "contactAria": "Send me a message"
+    "visits": "visits"
   },
   "contact": {
     "title": "Get in touch",
@@ -50,6 +48,6 @@
     "successTitle": "Message sent",
     "successBody": "Thanks for reaching out — I'll get back to you soon.",
     "error": "Something went wrong. Please try again in a moment.",
-    "close": "Close"
+    "sendAnother": "Send another message"
   }
 }
